@@ -1,0 +1,57 @@
+{
+  "resumes": [
+    {
+      "_id": "1",
+      "filename": "1778302543060-test-resume.txt",
+      "filepath": "C:\\Users\\kalim\\OneDrive\\Desktop\\ra\\backend\\uploads\\1778302543060-test-resume.txt",
+      "originalName": "test-resume.txt",
+      "fileSize": 2125,
+      "status": "completed",
+      "createdAt": "2026-05-09T04:55:43.079Z",
+      "updatedAt": "2026-05-09T04:55:43.116Z",
+      "analysis": {
+        "summary": "Professional with strong technical and leadership capabilities. Resume demonstrates progressive career growth and diverse skill set.",
+        "skills": [
+          "JavaScript",
+          "React",
+          "Node.js",
+          "Python",
+          "Project Management",
+          "Team Leadership",
+          "Problem Solving",
+          "Communication"
+        ],
+        "experience": [
+          "Senior Software Engineer - TechCorp (2020-Present): Led development of 3 major projects",
+          "Software Engineer - StartupXYZ (2018-2020): Built full-stack applications",
+          "Junior Developer - WebDev Inc (2016-2018): Maintained and improved legacy systems"
+        ],
+        "education": [
+          "Bachelor of Science in Computer Science - State University (2016)",
+          "AWS Certified Solutions Architect - Professional (2021)",
+          "Google Cloud Professional Data Engineer - Certification (2022)"
+        ],
+        "strengths": [
+          "Strong technical foundation across multiple languages and frameworks",
+          "Proven track record of leading successful projects",
+          "Excellent communication and collaboration skills",
+          "Continuous learning and professional development"
+        ],
+        "improvements": [
+          "Consider adding more quantifiable achievements (numbers, percentages)",
+          "Include specific technologies and tools used in each role",
+          "Add metrics for project impacts or business outcomes",
+          "Expand on soft skills with specific examples"
+        ],
+        "score": 78,
+        "recommendations": [
+          "Restructure experience bullets to start with action verbs (Led, Developed, Implemented)",
+          "Add links to portfolio or GitHub projects",
+          "Include metrics: \"Improved performance by 40%\" or \"Led team of 5 engineers\"",
+          "Tailor resume content to job descriptions you are applying for",
+          "Keep resume to one page for early career, maximum two pages for experienced professionals"
+        ]
+      }
+    }
+  ]
+}
